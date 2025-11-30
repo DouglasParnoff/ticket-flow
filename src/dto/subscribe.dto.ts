@@ -1,6 +1,6 @@
 export class Subscribe {
-    clientId: number;
-    constructor(clientId: number) {
-        this.clientId = clientId;
-    }
+  customerId: number;
+  constructor(customerId: number) {
+    this.customerId = customerId;
+  }
 }
